@@ -5,21 +5,21 @@
 class Agys < Formula
   desc "Terminal session manager (TUI & CLI) for Antigravity CLI (agy)"
   homepage "https://github.com/xinx1n/agys"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/xinx1n/agys/releases/download/v0.1.0/agys_0.1.0_darwin_amd64.tar.gz"
-      sha256 "6cc7a5505763bd94aac4e43ad1597d89d96c6f65036fe9243bc75801c11309a6"
+      url "https://github.com/xinx1n/agys/releases/download/v0.1.1/agys_0.1.1_darwin_amd64.tar.gz"
+      sha256 "9fbfed5b60e76fe6f4d7f5aa0e644a235237c777ccc3a903abc1da1de52cc6c2"
 
       define_method(:install) do
         bin.install "agys"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/xinx1n/agys/releases/download/v0.1.0/agys_0.1.0_darwin_arm64.tar.gz"
-      sha256 "a3e95378dc02c1cddd45125c5c82c499a6e8ffb7d5c5d259751271b3d6eff034"
+      url "https://github.com/xinx1n/agys/releases/download/v0.1.1/agys_0.1.1_darwin_arm64.tar.gz"
+      sha256 "e0ce23bb89c8ba2ccf9bc7881f9b80746546916c7d681d1772df28822cf489d9"
 
       define_method(:install) do
         bin.install "agys"
@@ -29,15 +29,15 @@ class Agys < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xinx1n/agys/releases/download/v0.1.0/agys_0.1.0_linux_amd64.tar.gz"
-      sha256 "a6d3ab8109b8221932a2cbf772237c3fc1f237f41f3e45875b90ec09c71856af"
+      url "https://github.com/xinx1n/agys/releases/download/v0.1.1/agys_0.1.1_linux_amd64.tar.gz"
+      sha256 "185da5907b7f78b81e49517e75847a851907b0a0b5fcfc5227da66645382df1b"
       define_method(:install) do
         bin.install "agys"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/xinx1n/agys/releases/download/v0.1.0/agys_0.1.0_linux_arm64.tar.gz"
-      sha256 "69a3d034825ab10da68299889724dc4ea5d09fc9b31dca89431689f4c9b4ee97"
+      url "https://github.com/xinx1n/agys/releases/download/v0.1.1/agys_0.1.1_linux_arm64.tar.gz"
+      sha256 "f9557b7ecd79365d26aca7d030b8c5e8842fe86688af6b4365db4a8acb75b79e"
       define_method(:install) do
         bin.install "agys"
       end
